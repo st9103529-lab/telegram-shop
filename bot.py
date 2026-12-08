@@ -10,13 +10,13 @@ from telebot import types
 from dotenv import load_dotenv
 
 load_dotenv()
-TOKEN = os.getenv("BOT_TOKEN", "").strip()
+TOKEN = os.getenv("9188401019:AAGcTehihGEVl1h0qfZjd8z0xD_a5WeIxTw", "").strip()
 PAYMENT_PROVIDER_TOKEN = os.getenv("PAYMENT_PROVIDER_TOKEN", "").strip()
 ADMIN_IDS = {int(x.strip()) for x in os.getenv("ADMIN_IDS", "").split(",") if x.strip().isdigit()}
 DB_PATH = os.getenv("DB_PATH", "data/shop.sqlite3")
 
 if not TOKEN:
-    raise RuntimeError("Не задано BOT_TOKEN. Створіть .env на основі .env.example.")
+    raise RuntimeError("9188401019:AAGcTehihGEVl1h0qfZjd8z0xD_a5WeIxTw")
 
 os.makedirs(os.path.dirname(DB_PATH) or ".", exist_ok=True)
 
